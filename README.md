@@ -78,6 +78,7 @@ cp starship.toml  ~/.config/starship.toml
 cp rofimoji.rc    ~/.config/rofimoji.rc
 
 # Unidades systemd de la sesión (Waybar ligado a sway-session.target)
+mkdir -p ~/.config/systemd/user
 cp -rT sway/systemd/user ~/.config/systemd/user
 systemctl --user daemon-reload
 systemctl --user mask waybar.service
