@@ -20,9 +20,7 @@ Mis archivos personales de **Sway (Wayland)** con **Waybar**, **wofi**, **alacri
 ## Autor original
 
 Adaptación a Sway del setup de i3 de **justaguylinux**
-(<https://codeberg.org/justaguylinux/i3-setup>). Las **Nerd Fonts** y los
-**temas GTK/iconos** (Orchis/Colloid) se instalan con los scripts de
-**butterscripts** del mismo autor.
+(<https://codeberg.org/justaguylinux/i3-setup>).
 
 ---
 
@@ -57,15 +55,11 @@ sudo update-alternatives --set x-terminal-emulator /usr/bin/alacritty
 
 ```bash
 # Nerd Fonts -> ~/.local/share/fonts
-curl -fsSL https://codeberg.org/justaguylinux/butterscripts/raw/branch/main/theming/install_nerdfonts.sh -o /tmp/install_nerdfonts.sh
-bash /tmp/install_nerdfonts.sh
+bash scripts/install_fonts.sh
 
 # GTK Orchis + iconos Colloid -> ~/.themes y ~/.local/share/icons
 # (también crea ~/.config/gtk-3.0/settings.ini, que usa el thememenu)
-curl -fsSL https://codeberg.org/justaguylinux/butterscripts/raw/branch/main/theming/install_theme.sh -o /tmp/install_theme.sh
-bash /tmp/install_theme.sh
-
-fc-cache -f
+bash scripts/install_themes.sh
 ```
 
 ---
